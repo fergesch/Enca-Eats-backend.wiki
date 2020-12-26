@@ -1,0 +1,19 @@
+- Generate list of 3 restaurants based on criteria
+  - Can redo search if user is unsatisfied, should not include prior 3 in next search
+- Possible Criteria
+  - Cuisine Category
+  - Cuisine subcategory (optional)
+  - Star rating
+  - Neighborhood
+  - Dollar rating
+  - Previously visited
+  - Want to visit (user starred)
+- User-provided data
+  - Want to visit flag
+  - Previously visited
+  - Restaurant notes (free-form).
+- Pages
+  - Account (has widgets for 3 below pages)
+  - Wishlist
+  - Reviews/Notes
+  - Visited
