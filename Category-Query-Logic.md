@@ -1,0 +1,1 @@
+Allow users to only select categories with parent of Restaurant and Food. Backend will do a lookup for the child categories for selected and query for the selected and child categories. Need a cosmos table with items for each selectable category and all of its children and descendants.
